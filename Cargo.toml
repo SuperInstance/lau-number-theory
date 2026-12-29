@@ -6,6 +6,11 @@ license = "MIT"
 repository = "https://github.com/SuperInstance/lau-number-theory"
 description = "Algebraic and analytic number theory — primes, modular arithmetic, Diophantine equations, and cryptographic agent ID generation"
 
+homepage = "https://github.com/SuperInstance/lau-number-theory"
+documentation = "https://docs.rs/lau-number-theory"
+readme = "README.md"
+keywords = ["lau", "number", "theory", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 nalgebra = "0.33"
